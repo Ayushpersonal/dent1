@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dental Clinic Aesthetic | Advanced Dentistry & Perfect Smiles</title>
+  <meta name="description"
+    content="Elevating dental care standards with gentle techniques, state-of-the-art technology, and personalized aesthetic dentistry. Book your free consultation today!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 3C8.5 3 6.5 5 6.5 8C6.5 11 8.5 12.5 9.5 16C10.2 18.5 11 21 12 21C13 21 13.8 18.5 14.5 16C15.5 12.5 17.5 11 17.5 8C17.5 5 15.5 3 12 3Z"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12 7V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M10.5 8.5H13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <span class="brand-text">Dental Clinic <span>Aesthetic</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#technology" class="nav-link">Technology</a>
+        <a href="#why-us" class="nav-link">Why Us</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+918630572679" class="phone-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+            </path>
+          </svg>
+          <span>+91 8630572679</span>
+        </a>
+        <button class="btn btn-primary" onclick="openBookingModal()">Book Appointment</button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (Split Layout) -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <!-- Hero Left Copy -->
+        <div class="hero-left">
+          <div class="trust-pill">
+            <span class="sparkle">✨</span> Premier Aesthetic Dental Clinic
+          </div>
+          <h1 class="hero-title">Advanced Dentistry, Crafted for Your Perfect Smile.</h1>
+          <p class="hero-subtitle">
+            Gentle techniques, state-of-the-art 3D technology, and expert care personalized for your unique aesthetic
+            and oral health.
+          </p>
+          <div class="hero-cta-group">
+            <button class="btn btn-primary btn-lg" onclick="openBookingModal()">
+              <span>Book an Appointment</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+            <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
+          </div>
+
+          <!-- Trust Badges & Social Proof -->
+          <div class="hero-trust-bar">
+            <div class="avatar-group">
+              <img src="assets/patient_story.png" alt="Happy Patient Avatar" class="avatar-img">
+              <img src="assets/dentist_team.png" alt="Specialist Avatar" class="avatar-img">
+              <img src="assets/hero_dentist.png" alt="Doctor Avatar" class="avatar-img">
+              <div class="avatar-count">+20k</div>
+            </div>
+            <div class="trust-details">
+              <div class="stars">★★★★★ <span class="rating-num">4.9/5</span></div>
+              <p class="trust-text"><strong>20k+ Happy Smiles</strong> & Verified Google Reviews</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Lead Generation Card -->
+        <div class="hero-right">
+          <div class="lead-card">
+            <div class="lead-card-header">
+              <span class="card-tag">Free Consultation</span>
+              <h3>Get Expert Dental Guidance</h3>
+              <p>Book your free aesthetic & oral checkup consultation today.</p>
+            </div>
+            <form id="hero-lead-form" onsubmit="handleLeadSubmit(event)">
+              <div class="form-group">
+                <label for="patient-name">Patient Name*</label>
+                <input type="text" id="patient-name" required placeholder="Enter full name" class="form-input">
+              </div>
+
+              <div class="form-group">
+                <label for="patient-phone">Phone Number*</label>
+                <input type="tel" id="patient-phone" required placeholder="+1 (555) 000-0000" class="form-input">
+              </div>
+
+              <div class="form-group">
+                <label for="service-select">Select Service*</label>
+                <select id="service-select" required class="form-input form-select">
+                  <option value="" disabled selected>Choose a dental service</option>
+                  <option value="aligners">Clear Aligners & Braces</option>
+                  <option value="implants">Dental Implants & Crowns</option>
+                  <option value="whitening">Laser Teeth Whitening</option>
+                  <option value="veneers">Smile Makeovers / Veneers</option>
+                  <option value="root-canal">Root Canal Therapy</option>
+                  <option value="hygiene">Preventive Hygiene & Cleaning</option>
+                </select>
+              </div>
+
+              <div class="form-group captcha-group">
+                <label for="captcha-input">Security Verification</label>
+                <div class="captcha-box">
+                  <span class="captcha-badge" id="captcha-code">1286</span>
+                  <input type="text" id="captcha-input" required placeholder="Enter 4-digit code"
+                    class="form-input captcha-input" maxlength="4">
+                </div>
+              </div>
+
+              <div class="form-checkbox-group">
+                <input type="checkbox" id="terms-agree" required>
+                <label for="terms-agree">I declare that the information provided above is correct. I agree to receive
+                  consultation updates.</label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Claim Free Consultation</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Key Stats Bar -->
+    <section class="stats-bar">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <div class="stat-info">
+              <h3 class="stat-number" data-target="50000">50k+</h3>
+              <p class="stat-label">Happy Patients</p>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <div class="stat-info">
+              <h3 class="stat-number" data-target="99">99%</h3>
+              <p class="stat-label">Pain-Free Procedures</p>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+              </svg>
+            </div>
+            <div class="stat-info">
+              <h3 class="stat-number" data-target="15">15+</h3>
+              <p class="stat-label">Specialized Dentists</p>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </div>
+            <div class="stat-info">
+              <h3 class="stat-number">Open 7 Days</h3>
+              <p class="stat-label">8 AM - 9 PM Everyday</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Aesthetic & Dental Services Grid -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-badge">Comprehensive Dental Care</span>
+          <h2 class="section-title">Our Key Aesthetic & Dental Services</h2>
+          <p class="section-subtitle">Tailored treatments combining clinical precision with aesthetic perfection for
+            long-lasting confidence.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card" onclick="openServiceDetail('aligners')">
+            <div class="service-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M12 3C8 3 5 5 5 9v6c0 4 3 6 7 6s7-2 7-6V9c0-4-3-6-7-6z" />
+                <path d="M8 10h8" />
+                <path d="M9 14h6" />
+              </svg>
+            </div>
+            <h3>Clear Aligners & Braces</h3>
+            <p>Virtually invisible, custom 3D aligners for seamless teeth alignment without metal brackets.</p>
+            <span class="service-link">View Details &rarr;</span>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card" onclick="openServiceDetail('implants')">
+            <div class="service-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M12 2v6M12 12v10M9 8h6M9 16h6" />
+                <circle cx="12" cy="10" r="2" />
+              </svg>
+            </div>
+            <h3>Dental Implants & Crowns</h3>
+            <p>Permanent titanium implants capped with ceramic crowns that feel and look like natural teeth.</p>
+            <span class="service-link">View Details &rarr;</span>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card" onclick="openServiceDetail('whitening')">
+            <div class="service-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path
+                  d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+              </svg>
+            </div>
+            <h3>Laser Teeth Whitening</h3>
+            <p>In-clinic advanced blue laser whitening procedure elevating your smile by up to 8 shades in 45 minutes.
+            </p>
+            <span class="service-link">View Details &rarr;</span>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card" onclick="openServiceDetail('veneers')">
+            <div class="service-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </div>
+            <h3>Smile Makeovers / Veneers</h3>
+            <p>Ultra-thin porcelain veneers handcrafted to redesign shape, shade, and symmetry flawlessly.</p>
+            <span class="service-link">View Details &rarr;</span>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card" onclick="openServiceDetail('root-canal')">
+            <div class="service-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M12 2a5 5 0 0 0-5 5v10a5 5 0 0 0 10 0V7a5 5 0 0 0-5-5z" />
+                <path d="M12 7v10" />
+              </svg>
+            </div>
+            <h3>Root Canal Therapy</h3>
+            <p>Gentle micro-endodontic single-sitting treatment designed for immediate pain relief and tooth saving.</p>
+            <span class="service-link">View Details &rarr;</span>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card" onclick="openServiceDetail('hygiene')">
+            <div class="service-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <h3>Preventive Hygiene & Cleaning</h3>
+            <p>Comprehensive oral detox, ultrasonic tartar removal, polishing, and protective enamel scaling.</p>
+            <span class="service-link">View Details &rarr;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology & Sterilization Standards -->
+    <section class="tech-section" id="technology">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-badge">Safety & Excellence</span>
+          <h2 class="section-title">Safety, Precision, and Innovation</h2>
+          <p class="section-subtitle">Advanced care powered by top-tier safety standards, 10X sterilization protocols,
+            and digital dentistry.</p>
+        </div>
+
+        <div class="tech-grid">
+          <div class="tech-card">
+            <div class="tech-card-image">
+              <img src="assets/clinic_tech.png" alt="10X Sterilization Protocols">
+              <div class="tech-badge">10X Safety standard</div>
+            </div>
+            <div class="tech-card-content">
+              <h3>10X Sterilization & Safety Protocols</h3>
+              <p>Rigid 4-Step autoclave sterilization process assuring an ultra-hygienic, spotless clinic environment
+                with single-use instruments.</p>
+              <ul class="tech-list">
+                <li><span class="check-icon">✓</span> Class-B Autoclave Sterilization</li>
+                <li><span class="check-icon">✓</span> Air Purification & HEPA Filtration</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-card-image">
+              <img src="assets/hero_dentist.png" alt="3D Digital Scanning">
+              <div class="tech-badge">AI Diagnostics</div>
+            </div>
+            <div class="tech-card-content">
+              <h3>3D Digital Smile Scanning & AI Diagnostics</h3>
+              <p>Zero-discomfort intraoral 3D camera scanning delivering instant digital smile simulations before
+                starting your treatment.</p>
+              <ul class="tech-list">
+                <li><span class="check-icon">✓</span> Radiation-Free 3D Intraoral Scan</li>
+                <li><span class="check-icon">✓</span> AI Smile Preview Simulation</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-card-image">
+              <img src="assets/dentist_team.png" alt="Pain-Free Anesthesia">
+              <div class="tech-badge">Gentle Care</div>
+            </div>
+            <div class="tech-card-content">
+              <h3>Pain-Free Anesthesia & Gentle Care</h3>
+              <p>Computerized pain-free local delivery systems ensuring anxiety-free, comfortable treatments for kids
+                and adults alike.</p>
+              <ul class="tech-list">
+                <li><span class="check-icon">✓</span> Computer-Controlled Wand Delivery</li>
+                <li><span class="check-icon">✓</span> Relaxing Ambient Care Environment</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Dental Clinic Aesthetic -->
+    <section class="why-section" id="why-us">
+      <div class="container why-container">
+        <div class="why-left">
+          <span class="section-badge">Why Patients Choose Us</span>
+          <h2 class="section-title">Elevating Dental Care Beyond Expectation</h2>
+          <p class="section-subtitle">We blend clinical expertise with personalized warmth, ensuring your journey to a
+            brilliant smile is clear, comfortable, and reassuring.</p>
+
+          <div class="why-cards-grid">
+            <!-- Card 1 -->
+            <div class="why-card">
+              <div class="why-card-header">
+                <div class="why-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </div>
+                <span class="why-tag">73% MDS Team</span>
+              </div>
+              <h3>Specialized Cosmetic Dentists</h3>
+              <p>Our team comprises 73% MDS specialists with over 10+ years of dedicated practice in aesthetic smile
+                makeovers and implantology.</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="why-card">
+              <div class="why-card-header">
+                <div class="why-icon icon-teal">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                </div>
+                <span class="why-tag tag-teal">ADA & ISO Standard</span>
+              </div>
+              <h3>Evidence-Based Care</h3>
+              <p>Every procedure adheres strictly to international ADA & ISO clinical protocols, using medical-grade
+                biocompatible materials.</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="why-card">
+              <div class="why-card-header">
+                <div class="why-icon icon-gold">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 14h-2v-2h2v2zm0-4h-2V7h2v5z" />
+                  </svg>
+                </div>
+                <span class="why-tag tag-gold">0% EMI Available</span>
+              </div>
+              <h3>Transparent Pricing</h3>
+              <p>Full upfront treatment cost estimates with flexible 0% interest monthly payment options. What you see
+                is what you pay.</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="why-card">
+              <div class="why-card-header">
+                <div class="why-icon icon-purple">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M12 8v4l3 3" />
+                  </svg>
+                </div>
+                <span class="why-tag tag-purple">15-Year Warranty</span>
+              </div>
+              <h3>Warranty on Implants & Crowns</h3>
+              <p>Enjoy complete peace of mind with our official 15-year warranty on titanium implants and porcelain
+                ceramic crowns.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-right">
+          <div class="team-photo-card">
+            <img src="assets/dentist_team.png" alt="Clinical Specialists Team">
+            <div class="floating-badge badge-1">
+              <div class="badge-icon">🏆</div>
+              <div>
+                <strong>73% MDS Specialists</strong>
+                <p>Top Tier Oral Surgeons</p>
+              </div>
+            </div>
+            <div class="floating-badge badge-2">
+              <div class="badge-icon">🛡️</div>
+              <div>
+                <strong>100% Sterilization Guarantee</strong>
+                <p>Zero Infection Policy</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video & Verified Patient Testimonials -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="testimonials-header-wrap">
+          <div class="section-header left-align">
+            <span class="section-badge patient-badge">PATIENT STORIES & TRANSFORMATIONS</span>
+            <h2 class="section-title">Real Smiles, Real Confidence</h2>
+            <p class="section-subtitle">Discover how we transformed everyday smiles with personalized, pain-free dental
+              aesthetics.</p>
+
+            <div class="aggregate-rating-pill">
+              <span class="stars-gold">★★★★★</span>
+              <span class="rating-text"><strong>4.9/5 Average Rating</strong> (2,500+ Verified Patient Reviews)</span>
+            </div>
+          </div>
+
+          <!-- Interactive Slider Arrows -->
+          <div class="slider-controls">
+            <button class="slider-arrow prev" onclick="scrollTestimonials(-1)" aria-label="Previous testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M15 18l-6-6 6-6" />
+              </svg>
+            </button>
+            <button class="slider-arrow next" onclick="scrollTestimonials(1)" aria-label="Next testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Floating Marquee Wrapper (Right-to-Left, Pauses on Hover) -->
+        <div class="marquee-wrapper">
+          <div class="marquee-track" id="marquee-track">
+            <!-- Card Set 1 -->
+            <div class="testimonial-card"
+              onclick="openVideoModal('Avantika R.', 'Clear Aligners', 'assets/patient_story.png')">
+              <div class="card-media">
+                <img src="assets/patient_story.png" alt="Patient Avantika">
+                <div class="glass-play-overlay">
+                  <div class="glass-play-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <span class="media-tag">Clear Aligners</span>
+              </div>
+              <div class="card-body">
+                <div class="card-stars">★★★★★</div>
+                <p class="card-quote">"My smile was completely transformed with clear aligners in just 8 months!
+                  Unbelievable pain-free experience from day one."</p>
+                <div class="patient-info-row">
+                  <div class="patient-details">
+                    <div class="patient-name-wrap">
+                      <span class="patient-name">Avantika R.</span>
+                      <span class="verified-check" title="Verified Patient">✓</span>
+                    </div>
+                    <p class="patient-subtext">Verified Patient • 8 Months • New York</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card"
+              onclick="openVideoModal('Dr. Pulak M.', 'Dental Implants', 'assets/hero_dentist.png')">
+              <div class="card-media">
+                <img src="assets/hero_dentist.png" alt="Patient Pulak">
+                <div class="glass-play-overlay">
+                  <div class="glass-play-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <span class="media-tag tag-implants">Dental Implants</span>
+              </div>
+              <div class="card-body">
+                <div class="card-stars">★★★★★</div>
+                <p class="card-quote">"I can chew normally again! The implant feels just like a natural tooth. The team
+                  made me feel completely at ease."</p>
+                <div class="patient-info-row">
+                  <div class="patient-details">
+                    <div class="patient-name-wrap">
+                      <span class="patient-name">Dr. Pulak M.</span>
+                      <span class="verified-check" title="Verified Patient">✓</span>
+                    </div>
+                    <p class="patient-subtext">Verified Patient • 3 Months • California</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card"
+              onclick="openVideoModal('Gurkiran K.', 'Smile Makeover', 'assets/dentist_team.png')">
+              <div class="card-media">
+                <img src="assets/dentist_team.png" alt="Patient Gurkiran">
+                <div class="glass-play-overlay">
+                  <div class="glass-play-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <span class="media-tag tag-veneers">Smile Makeover</span>
+              </div>
+              <div class="card-body">
+                <div class="card-stars">★★★★★</div>
+                <p class="card-quote">"The porcelain veneers look so natural and vibrant. My confidence has skyrocketed.
+                  Highly recommended clinic!"</p>
+                <div class="patient-info-row">
+                  <div class="patient-details">
+                    <div class="patient-name-wrap">
+                      <span class="patient-name">Gurkiran K.</span>
+                      <span class="verified-check" title="Verified Patient">✓</span>
+                    </div>
+                    <p class="patient-subtext">Verified Patient • Porcelain Veneers • Texas</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card"
+              onclick="openVideoModal('Neha Sharma', 'Laser Whitening', 'assets/patient_story.png')">
+              <div class="card-media">
+                <img src="assets/patient_story.png" alt="Patient Neha">
+                <div class="glass-play-overlay">
+                  <div class="glass-play-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <span class="media-tag tag-whitening">Laser Whitening</span>
+              </div>
+              <div class="card-body">
+                <div class="card-stars">★★★★★</div>
+                <p class="card-quote">"Brightened my teeth by 7 shades in under an hour right before my wedding day.
+                  Zero sensitivity during procedure!"</p>
+                <div class="patient-info-row">
+                  <div class="patient-details">
+                    <div class="patient-name-wrap">
+                      <span class="patient-name">Neha S.</span>
+                      <span class="verified-check" title="Verified Patient">✓</span>
+                    </div>
+                    <p class="patient-subtext">Verified Patient • 1 Session • Chicago</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card"
+              onclick="openVideoModal('Pratyush B.', 'Dental Crowns', 'assets/hero_dentist.png')">
+              <div class="card-media">
+                <img src="assets/hero_dentist.png" alt="Patient Pratyush">
+                <div class="glass-play-overlay">
+                  <div class="glass-play-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <span class="media-tag tag-implants">Dental Crowns</span>
+              </div>
+              <div class="card-body">
+                <div class="card-stars">★★★★★</div>
+                <p class="card-quote">"State-of-the-art 3D scanning made the crown fitting completely painless, precise,
+                  and super fast."</p>
+                <div class="patient-info-row">
+                  <div class="patient-details">
+                    <div class="patient-name-wrap">
+                      <span class="patient-name">Pratyush B.</span>
+                      <span class="verified-check" title="Verified Patient">✓</span>
+                    </div>
+                    <p class="patient-subtext">Verified Patient • 3 Days • Seattle</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Duplicated Card Set 2 for Seamless Continuous Infinite Loop -->
+            <div class="testimonial-card"
+              onclick="openVideoModal('Avantika R.', 'Clear Aligners', 'assets/patient_story.png')">
+              <div class="card-media">
+                <img src="assets/patient_story.png" alt="Patient Avantika">
+                <div class="glass-play-overlay">
+                  <div class="glass-play-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <span class="media-tag">Clear Aligners</span>
+              </div>
+              <div class="card-body">
+                <div class="card-stars">★★★★★</div>
+                <p class="card-quote">"My smile was completely transformed with clear aligners in just 8 months!
+                  Unbelievable pain-free experience from day one."</p>
+                <div class="patient-info-row">
+                  <div class="patient-details">
+                    <div class="patient-name-wrap">
+                      <span class="patient-name">Avantika R.</span>
+                      <span class="verified-check" title="Verified Patient">✓</span>
+                    </div>
+                    <p class="patient-subtext">Verified Patient • 8 Months • New York</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card"
+              onclick="openVideoModal('Dr. Pulak M.', 'Dental Implants', 'assets/hero_dentist.png')">
+              <div class="card-media">
+                <img src="assets/hero_dentist.png" alt="Patient Pulak">
+                <div class="glass-play-overlay">
+                  <div class="glass-play-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <span class="media-tag tag-implants">Dental Implants</span>
+              </div>
+              <div class="card-body">
+                <div class="card-stars">★★★★★</div>
+                <p class="card-quote">"I can chew normally again! The implant feels just like a natural tooth. The team
+                  made me feel completely at ease."</p>
+                <div class="patient-info-row">
+                  <div class="patient-details">
+                    <div class="patient-name-wrap">
+                      <span class="patient-name">Dr. Pulak M.</span>
+                      <span class="verified-check" title="Verified Patient">✓</span>
+                    </div>
+                    <p class="patient-subtext">Verified Patient • 3 Months • California</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card"
+              onclick="openVideoModal('Gurkiran K.', 'Smile Makeover', 'assets/dentist_team.png')">
+              <div class="card-media">
+                <img src="assets/dentist_team.png" alt="Patient Gurkiran">
+                <div class="glass-play-overlay">
+                  <div class="glass-play-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <span class="media-tag tag-veneers">Smile Makeover</span>
+              </div>
+              <div class="card-body">
+                <div class="card-stars">★★★★★</div>
+                <p class="card-quote">"The porcelain veneers look so natural and vibrant. My confidence has skyrocketed.
+                  Highly recommended clinic!"</p>
+                <div class="patient-info-row">
+                  <div class="patient-details">
+                    <div class="patient-name-wrap">
+                      <span class="patient-name">Gurkiran K.</span>
+                      <span class="verified-check" title="Verified Patient">✓</span>
+                    </div>
+                    <p class="patient-subtext">Verified Patient • Porcelain Veneers • Texas</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card"
+              onclick="openVideoModal('Neha Sharma', 'Laser Whitening', 'assets/patient_story.png')">
+              <div class="card-media">
+                <img src="assets/patient_story.png" alt="Patient Neha">
+                <div class="glass-play-overlay">
+                  <div class="glass-play-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <span class="media-tag tag-whitening">Laser Whitening</span>
+              </div>
+              <div class="card-body">
+                <div class="card-stars">★★★★★</div>
+                <p class="card-quote">"Brightened my teeth by 7 shades in under an hour right before my wedding day.
+                  Zero sensitivity during procedure!"</p>
+                <div class="patient-info-row">
+                  <div class="patient-details">
+                    <div class="patient-name-wrap">
+                      <span class="patient-name">Neha S.</span>
+                      <span class="verified-check" title="Verified Patient">✓</span>
+                    </div>
+                    <p class="patient-subtext">Verified Patient • 1 Session • Chicago</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card"
+              onclick="openVideoModal('Pratyush B.', 'Dental Crowns', 'assets/hero_dentist.png')">
+              <div class="card-media">
+                <img src="assets/hero_dentist.png" alt="Patient Pratyush">
+                <div class="glass-play-overlay">
+                  <div class="glass-play-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+                <span class="media-tag tag-implants">Dental Crowns</span>
+              </div>
+              <div class="card-body">
+                <div class="card-stars">★★★★★</div>
+                <p class="card-quote">"State-of-the-art 3D scanning made the crown fitting completely painless, precise,
+                  and super fast."</p>
+                <div class="patient-info-row">
+                  <div class="patient-details">
+                    <div class="patient-name-wrap">
+                      <span class="patient-name">Pratyush B.</span>
+                      <span class="verified-check" title="Verified Patient">✓</span>
+                    </div>
+                    <p class="patient-subtext">Verified Patient • 3 Days • Seattle</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Reviews Badge Widget -->
+        <div class="google-reviews-widget">
+          <div class="gr-left">
+            <div class="gr-logo">
+              <svg width="32" height="32" viewBox="0 0 24 24">
+                <path fill="#4285F4"
+                  d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                <path fill="#34A853"
+                  d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                <path fill="#FBBC05"
+                  d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
+                <path fill="#EA4335"
+                  d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" />
+              </svg>
+            </div>
+            <div>
+              <div class="gr-rating">
+                <span class="score">4.9</span>
+                <span class="stars-gold">★★★★★</span>
+              </div>
+              <p class="gr-sub">Based on <strong>2,500+ verified Google Ratings</strong></p>
+            </div>
+          </div>
+          <div class="gr-bars">
+            <div class="gr-bar-row"><span>5 Stars</span>
+              <div class="bar">
+                <div class="fill" style="width: 95%;"></div>
+              </div><span>95%</span>
+            </div>
+            <div class="gr-bar-row"><span>4 Stars</span>
+              <div class="bar">
+                <div class="fill" style="width: 5%;"></div>
+              </div><span>5%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Illustrated Split-Layout FAQ Section -->
+    <section class="faq-illustrated-section" id="faq">
+      <div class="faq-outer-frame">
+        <div class="faq-inner-canvas">
+          <!-- Abstract Background Botanical Shapes -->
+          <div class="botanical-shape shape-left"></div>
+          <div class="botanical-shape shape-right"></div>
+
+          <!-- Section Navigation Header -->
+          <div class="faq-canvas-header">
+            <div class="faq-brand-tag">CONTACT US</div>
+            <nav class="faq-mini-nav">
+              <a href="#hero">HOME</a>
+              <a href="#why-us">ABOUT US</a>
+              <a href="#services">SERVICES</a>
+              <a href="#faq" class="active">FAQ</a>
+            </nav>
+            <div class="faq-user-badge">
+              <span>HELLO, PATIENT</span>
+              <div class="badge-underline"></div>
+            </div>
+          </div>
+
+          <!-- Main Content Split Grid -->
+          <div class="faq-split-grid">
+            <!-- Left Column: Search Bar & Expandable Accordion List (50%) -->
+            <div class="faq-left-col">
+              <h2 class="faq-main-title">Frequently Asked Questions</h2>
+              
+              <!-- Search Input Pill -->
+              <div class="faq-search-wrapper">
+                <input type="text" id="faq-search-input" placeholder="Search question here..." class="faq-search-input" onkeyup="handleFaqSearch(this)">
+                <div class="search-icon-btn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                </div>
+              </div>
+
+              <!-- Accordion List -->
+              <div class="faq-accordion-list">
+                <!-- Item 1 (Active / Expanded) -->
+                <div class="faq-accordion-item active">
+                  <button class="faq-accordion-trigger" onclick="toggleIllustratedFaq(this)">
+                    <span class="faq-q-text">Are aesthetic dental treatments painful?</span>
+                    <span class="faq-accordion-icon">−</span>
+                  </button>
+                  <div class="faq-accordion-body">
+                    <p>Not at all. We utilize modern gentle anesthesia and non-invasive 3D planning to ensure complete comfort throughout every procedure.</p>
+                  </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="faq-accordion-item">
+                  <button class="faq-accordion-trigger" onclick="toggleIllustratedFaq(this)">
+                    <span class="faq-q-text">How long does clear aligner treatment take?</span>
+                    <span class="faq-accordion-icon">+</span>
+                  </button>
+                  <div class="faq-accordion-body">
+                    <p>Most aligner cases take between 4 to 9 months, while veneers and teeth whitening can often be completed in just 1 to 2 visits.</p>
+                  </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="faq-accordion-item">
+                  <button class="faq-accordion-trigger" onclick="toggleIllustratedFaq(this)">
+                    <span class="faq-q-text">Do you accept dental insurance & payment plans?</span>
+                    <span class="faq-accordion-icon">+</span>
+                  </button>
+                  <div class="faq-accordion-body">
+                    <p>Yes, we work with all major dental insurance providers and provide 0% interest monthly financing options.</p>
+                  </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="faq-accordion-item">
+                  <button class="faq-accordion-trigger" onclick="toggleIllustratedFaq(this)">
+                    <span class="faq-q-text">What is included in the free 3D smile consultation?</span>
+                    <span class="faq-accordion-icon">+</span>
+                  </button>
+                  <div class="faq-accordion-body">
+                    <p>Your free consultation includes a digital 3D intraoral scan, oral health assessment, personalized smile makeover simulation, and an upfront cost treatment plan.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Down Arrow Indicator -->
+              <div class="faq-more-indicator" title="Scroll for more questions">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+              </div>
+            </div>
+
+            <!-- Right Column: 3D FAQ Character Illustration Graphic (50%) -->
+            <div class="faq-right-col">
+              <div class="faq-illustration-wrapper">
+                <div class="backdrop-circle-shadow"></div>
+                <img src="assets/FAQ.jpg" alt="3D Dental FAQ Illustration" class="faq-illustration-img">
+              </div>
+            </div>
+          </div>
+
+          <!-- Fallback Support Callout Card -->
+          <div class="faq-fallback-card">
+            <div class="ff-text">
+              <span>Can’t find the answer you’re looking for?</span>
+            </div>
+            <a href="https://wa.me/918630572679" target="_blank" rel="noopener" class="btn btn-primary ff-btn">
+              <span>Chat with Our Dental Team →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modern Luxury Footer -->
+  <footer class="footer-modern">
+    <div class="container">
+      <!-- Footer Newsletter Banner Card -->
+      <div class="footer-newsletter-card">
+        <div class="fn-left">
+          <h3>Stay Updated on Aesthetic Oral Health</h3>
+          <p>Get exclusive tips, smile maintenance guides, and members-only offers.</p>
+        </div>
+        <form class="fn-form" onsubmit="event.preventDefault(); showToast('🎉 Subscribed to Dental Clinic Aesthetic updates!'); this.reset();">
+          <input type="email" placeholder="Enter your email address" required class="fn-input">
+          <button type="submit" class="btn btn-primary fn-btn">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col footer-brand-col">
+          <a href="#" class="brand-logo footer-logo">
+            <div class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3C8.5 3 6.5 5 6.5 8C6.5 11 8.5 12.5 9.5 16C10.2 18.5 11 21 12 21C13 21 13.8 18.5 14.5 16C15.5 12.5 17.5 11 17.5 8C17.5 5 15.5 3 12 3Z"/></svg>
+            </div>
+            <span class="brand-text">Dental Clinic <span>Aesthetic</span></span>
+          </a>
+          <p class="footer-text">Setting global standards in aesthetic dentistry with digital 3D scanning, pain-free techniques, and lifetime warranties.</p>
+          <div class="social-pills">
+            <a href="#" class="social-pill" aria-label="Facebook">🌐 Facebook</a>
+            <a href="#" class="social-pill" aria-label="Instagram">📸 Instagram</a>
+            <a href="https://wa.me/918630572679" target="_blank" rel="noopener" class="social-pill" aria-label="WhatsApp">💬 WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Aesthetic Services</h4>
+          <ul class="f-links">
+            <li><a href="#services">Clear Aligners & Braces</a></li>
+            <li><a href="#services">Dental Implants & Crowns</a></li>
+            <li><a href="#services">Laser Teeth Whitening</a></li>
+            <li><a href="#services">Smile Makeovers & Veneers</a></li>
+            <li><a href="#services">Single-Sitting Root Canal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Working Hours</h4>
+          <div class="hours-card">
+            <div class="hour-row"><span>Mon - Fri:</span> <strong>8:00 AM - 9:00 PM</strong></div>
+            <div class="hour-row"><span>Saturday:</span> <strong>9:00 AM - 7:00 PM</strong></div>
+            <div class="hour-row"><span>Sunday:</span> <strong>10:00 AM - 5:00 PM</strong></div>
+            <div class="emergency-pill">🚨 24/7 Emergency Care Active</div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Clinic Contact</h4>
+          <p class="f-contact-item">📍 742 Evergreen Terrace, Medical District, Suite 100</p>
+          <p class="f-contact-item">📞 <a href="tel:+918630572679">+91 8630572679</a></p>
+          <p class="f-contact-item">✉️ care@dentalclinicaesthetic.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 Dental Clinic Aesthetic. All rights reserved.</p>
+        <div class="bottom-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">HIPAA Compliance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <div class="sticky-mobile-bar">
+    <a href="tel:+918630572679" class="btn btn-mobile-call">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Call Now</span>
+    </a>
+    <button class="btn btn-primary btn-mobile-book" onclick="openBookingModal()">
+      <span>Book Consultation</span>
+    </button>
+  </div>
+
+  <!-- Global Booking Modal -->
+  <div class="modal-overlay" id="booking-modal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeBookingModal()">&times;</button>
+      <div class="modal-header">
+        <span class="card-tag">Priority Appointment</span>
+        <h3 id="modal-title">Book Your Appointment</h3>
+        <p>Select your preferred date & time for a personalized consultation.</p>
+      </div>
+
+      <form id="modal-booking-form" onsubmit="handleModalBookingSubmit(event)">
+        <div class="form-group">
+          <label for="modal-name">Full Name*</label>
+          <input type="text" id="modal-name" required placeholder="John Doe" class="form-input">
+        </div>
+        <div class="form-group">
+          <label for="modal-phone">Phone Number*</label>
+          <input type="tel" id="modal-phone" required placeholder="+91 8630572679" class="form-input">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="modal-date">Preferred Date*</label>
+            <input type="date" id="modal-date" required class="form-input">
+          </div>
+          <div class="form-group">
+            <label for="modal-time">Preferred Time*</label>
+            <select id="modal-time" required class="form-input form-select">
+              <option value="morning">Morning (9:00 AM - 12:00 PM)</option>
+              <option value="afternoon">Afternoon (12:00 PM - 4:00 PM)</option>
+              <option value="evening">Evening (4:00 PM - 8:00 PM)</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full" style="margin-top: 10px;">
+          Confirm Booking
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Video Testimonial Modal -->
+  <div class="modal-overlay" id="video-modal">
+    <div class="modal-card video-modal-card">
+      <button class="modal-close" onclick="closeVideoModal()">&times;</button>
+      <div class="video-modal-header">
+        <h3 id="vmodal-patient-name">Patient Story</h3>
+        <span class="treatment-tag" id="vmodal-tag">Patient Review</span>
+      </div>
+      <div class="video-player-box">
+        <img id="vmodal-img" src="" alt="Patient Story Large">
+        <div class="video-play-overlay-large">
+          <div class="big-play-button">▶</div>
+          <p>Playing Patient Video Story...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast-notification">
+    <div class="toast-icon">✓</div>
+    <div class="toast-message" id="toast-message">Your consultation request has been received! Our team will call you within 15 minutes.</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
